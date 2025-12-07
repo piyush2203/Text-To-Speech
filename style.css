@@ -1,0 +1,110 @@
+/* Gradient Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Poppins, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+/* Background animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Main box */
+.wrapper {
+  width: 620px;
+  padding: 60px;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+.wrapper h1 {
+    padding-bottom: 6px;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  height: 240px;
+  border-radius: 12px;
+  padding: 12px;
+  border: 2px solid rgba(255,255,255,0.4);
+  outline: none;
+  resize: none;
+  font-size: 15px;
+  background: rgba(255,255,255,0.25);
+  color: white;
+  backdrop-filter: blur(5px);
+}
+
+textarea::placeholder {
+  color: #eeeeee;
+}
+
+/* to change the scroll bar of text area */
+textarea::-webkit-scrollbar {
+  width: 102px;
+}
+
+/* Controls layout */
+.controls {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Voice dropdown */
+select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  background: rgba(255,255,255,0.25);
+  color: white;
+  backdrop-filter: blur(5px);
+}
+
+select option {
+  color: black;
+}
+
+/* Button */
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ffcc00;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffdd44;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.95);
+}
